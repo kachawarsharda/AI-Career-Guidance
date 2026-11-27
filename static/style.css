@@ -1,10 +1,32 @@
+
+/* =================================
+   GLOBAL STYLES
+================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    overflow-x: hidden;
+}
+
 body {
     background: #f1f5f9;
     font-family: Arial, sans-serif;
+    width: 100%;
+    margin: 0;
+    overflow-x: hidden;
 }
+
+/* =================================
+   HOME PAGE CARD
+================================= */
 
 .main-card {
     background: white;
+    width: 100%;
     max-width: 650px;
     margin: 70px auto;
     padding: 40px;
@@ -12,23 +34,213 @@ body {
     box-shadow: 0 5px 25px rgba(0,0,0,0.1);
 }
 
+/* =================================
+   HEADINGS
+================================= */
+
 h1 {
     color: #1e3a8a;
     font-weight: bold;
     margin-bottom: 20px;
+    overflow-wrap: break-word;
 }
+
+h2, h3, h4, h5, h6 {
+    overflow-wrap: break-word;
+}
+
+/* =================================
+   CARDS
+================================= */
 
 .card {
     border: none;
     border-radius: 12px;
     box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+    overflow-wrap: break-word;
 }
+
+/* =================================
+   PROGRESS BAR
+================================= */
 
 .progress {
     height: 15px;
+    border-radius: 10px;
+    overflow: hidden;
 }
+
+.progress-bar {
+    border-radius: 10px;
+}
+
+/* =================================
+   BADGES
+================================= */
 
 .badge {
     padding: 8px 12px;
     margin: 3px;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+/* =================================
+   BUTTONS
+================================= */
+
+.btn {
+    border-radius: 8px;
+    max-width: 100%;
+    white-space: normal;
+}
+
+/* =================================
+   INPUT FIELDS
+================================= */
+
+.form-control {
+    max-width: 100%;
+}
+
+/* =================================
+   COMPANY CARDS
+================================= */
+
+.company-card {
+    margin-bottom: 15px;
+}
+
+.company-card .card {
+    height: 100%;
+}
+
+/* =================================
+   TABLETS
+================================= */
+
+@media screen and (max-width: 991px) {
+
+    .main-card {
+        max-width: 600px;
+        margin: 40px auto;
+        padding: 30px;
+    }
+
+}
+
+/* =================================
+   MOBILE PHONES
+================================= */
+
+@media screen and (max-width: 576px) {
+
+    .container {
+        width: 100%;
+        max-width: 100%;
+        padding-left: 15px;
+        padding-right: 15px;
+        margin-top: 20px !important;
+    }
+
+    .main-card {
+        width: 100%;
+        max-width: 100%;
+        margin: 10px auto;
+        padding: 20px 15px;
+        border-radius: 12px;
+    }
+
+    h1 {
+        font-size: 25px;
+        line-height: 1.3;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    h3 {
+        font-size: 20px;
+    }
+
+    h4 {
+        font-size: 18px;
+    }
+
+    h5 {
+        font-size: 16px;
+    }
+
+    p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .card {
+        padding: 15px !important;
+        margin-bottom: 15px;
+    }
+
+    .form-control {
+        width: 100%;
+        font-size: 16px;
+        padding: 12px;
+    }
+
+    .btn {
+        width: 100%;
+        min-height: 46px;
+        font-size: 15px;
+        margin-bottom: 8px;
+    }
+
+    .badge {
+        font-size: 12px;
+        padding: 7px 9px;
+    }
+
+    .progress {
+        height: 12px;
+    }
+
+    .row {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .row > * {
+        padding-left: 6px;
+        padding-right: 6px;
+    }
+
+    .company-card {
+        width: 100%;
+    }
+
+    .text-center {
+        overflow-wrap: break-word;
+    }
+
+}
+
+/* =================================
+   SMALL MOBILE PHONES
+================================= */
+
+@media screen and (max-width: 375px) {
+
+    .main-card {
+        padding: 15px 12px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    .container {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
 }
